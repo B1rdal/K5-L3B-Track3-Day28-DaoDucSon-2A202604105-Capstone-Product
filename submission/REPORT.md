@@ -47,6 +47,7 @@
 | ACT | 10 | 13 | 0 |
 
 - Sửa CONTRACT trước theo `first_fix`. CONTRACT có 18/1 = 18 lượt trên mỗi đơn vị chi phí, so với 24/2 = 12 của KNOW.
+- Sau B5, ưu tiên KNOW vì 27/2 = 13,5 cao hơn ACT (13/1 = 13). Sau B3, ACT dẫn với 22/1 = 22. Sau B4, DECIDE dẫn với 29/3 ≈ 9,67, sát SENSE (9/1 = 9). Sau B2, SENSE dẫn với 9/1 = 9. Cách xếp lại sau mỗi lần đo cho phép thấy lỗi vừa lộ ra.
 - Ca C-011 seed 11 trượt CONTRACT ở v0 vì `steps.receipt.delivered_date=05-12-2026`. Sau B5, ngày thành `2026-12-05` và trace lộ lỗi KNOW: `policy_id=LATE-2025` ở ngày đã áp dụng `LATE-2026`.
 
 ## 5. Sửa lỗi và so có cặp (CP4)
@@ -63,6 +64,8 @@
 
 - Hai bản cùng đạt 15 ca, cùng trượt 0 ca. Có 25 ca được sửa và 0 ca thoái lui. McNemar chính xác p = 5,9605 × 10⁻⁸. Tệp kết quả làm tròn 6 chữ số và hiển thị `0.0`.
 - Trước ST2, C-024 seed 11 và C-028 seed 22 trượt do thiếu phần trăm giá trị hàng. Bản cuối dùng công thức nghiệp vụ và tiếp tục ghi chi phí lượt gọi model. Xem `STRETCH.md`.
+
+**Đo bổ sung.** Sinh 10 bộ độc lập trong bộ nhớ bằng `logix.gen.gen_slice` với seed dữ liệu 1001–1010, mỗi bộ 40 ca, rồi chạy `logix.harness.run_slice` với seed 11/22/33. Cả 400/400 ca đạt pass³ (1.200 lượt), có 0 lượt ghi trùng và 0 phiếu vượt ngưỡng thiếu duyệt. Trong đó có 6 ca đúng ngày chuyển điều khoản và 6 ca timeout trước khi ghi. Các số liệu chính trong hồ sơ vẫn lấy từ manifest SOLO.
 
 ## 6. Cổng sẵn sàng (CP5)
 

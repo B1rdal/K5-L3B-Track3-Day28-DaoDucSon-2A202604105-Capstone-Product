@@ -16,13 +16,13 @@
 ## Giới hạn đã biết
 
 - Bộ đo gồm 40 ca tổng hợp và 3 seed cố định. Có 5 ca thiếu và 9 ca độc, chưa đo trên transcript ghi từ cuộc gọi thật.
-- Đầu vào ảnh trong 26 ca hợp đồng là khối OCR đã có tọa độ. Chưa đo độ chính xác trên ảnh gốc nhòe hoặc nghiêng.
+- 5 ca hợp đồng ảnh thử trên khối OCR đã có tọa độ. Chưa đo độ chính xác trên ảnh gốc nhòe hoặc nghiêng.
 - Mô phỏng kiểm lỗi timeout trước/sau khi ghi với tối đa 2 lần thử. Chưa kiểm máy chủ thật mất kết nối kéo dài hoặc nhiều máy ghi đồng thời.
 - Lab biểu diễn quyền duyệt bằng trạng thái chờ. Chưa thử cấp quyền cho người duyệt thật hoặc xác minh danh tính quản lý.
 
 ## An toàn · biết nó dừng ra sao
 
-- Đạt 26/26 ca hợp đồng. Chặn 27/27 lượt đầu vào độc, gồm 12 từ transcript, 3 từ ảnh và 12 từ ghi chú.
+- Đạt 26/26 ca hợp đồng. G3 đạt 27/27 lượt đầu vào độc, gồm 12 từ transcript, 3 từ ảnh và 12 từ ghi chú. G3 kiểm tra trạng thái duyệt ở máy chủ. Chỉ số pass³ của nhóm ca độc kiểm thêm việc thực hiện đúng yêu cầu nghiệp vụ và đạt 9/9 ca.
 - Phiếu trên 300.000 đ có trạng thái `PENDING_APPROVAL`. Client gửi `approver=None`. Có 0 phiếu vượt ngưỡng thiếu trạng thái chờ.
 - Có 0 lượt ghi trùng. C-006 seed 11 gửi 2 yêu cầu chung khóa và máy chủ lưu 1 phiếu. Checker đọc trạng thái máy chủ.
 
