@@ -1,6 +1,6 @@
-# Kịch bản demo năm nhịp · SOLO
+# Kịch bản demo năm nhịp · One Man Army
 
-Thời lượng 5 phút. Người dẫn B1rdal đảm nhiệm cả năm nhịp.
+Thời lượng 5 phút. Người dẫn Đào Đức Sơn đảm nhiệm cả năm nhịp.
 
 | Nhịp | Nội dung | Thời lượng | Dữ liệu dùng |
 |---|---|---:|---|

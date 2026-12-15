@@ -1,5 +1,6 @@
-# Báo cáo capstone · C-M3 · SOLO
+# Báo cáo capstone · C-M3 · One Man Army
 
+- Đào Đức Sơn · MSHV 2A202604105 · Mã nhóm SOLO.
 - L3/L4 · Track 3 · Ngày 28.
 - Manifest `5eca85b8b162d858a149b6c100becec938ec694176aa119c4c5af39145190ea2` · 40 ca × 3 seed (11/22/33).
 - Tag `quyloi-d28` lưu bản v0 và số đo trước khi sửa. Số liệu trong báo cáo lấy từ `results/`.

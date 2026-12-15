@@ -1,7 +1,8 @@
-# Hồ sơ sẵn sàng · C-M3 · SOLO
+# Hồ sơ sẵn sàng · C-M3 · One Man Army
 
 ## Đo · con số có điều kiện
 
+- Mã nhóm sinh dữ liệu: SOLO.
 - Manifest `5eca85b8b162d858a149b6c100becec938ec694176aa119c4c5af39145190ea2` · 40 ca × 3 seed (11/22/33).
 - pass³ đạt 40/40 (100%, Wilson 95% [91,24%; 100%]). pass@1 đạt 120/120 (100%).
 - So với v0, 25 ca từ trượt sang đạt, 0 ca thoái lui. McNemar hai phía chính xác p = 5,9605 × 10⁻⁸.
