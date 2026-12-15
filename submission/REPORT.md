@@ -78,4 +78,4 @@
 
 ## Sử dụng AI
 
-Codex hỗ trợ triển khai CP1–CP5, sửa sản phẩm, tổng hợp báo cáo và dựng bản ghi chạy demo theo ngoại lệ cho phép dùng AI hoàn thành bài. Kiểm tra bằng 141 test công khai, `evaluate.py` (70/70), JSON và trace từ `run.py all`.
+Codex hỗ trợ triển khai CP1–CP5, sửa sản phẩm, tổng hợp báo cáo và dựng bản ghi chạy demo. Kiểm tra bằng 141 test công khai, `evaluate.py` (70/70), JSON và trace từ `run.py all`.
