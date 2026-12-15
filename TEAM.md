@@ -1,7 +1,8 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: SOLO
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): SOLO
+- Hình thức: một học viên đảm nhiệm P1–P5 theo ngoại lệ làm bài cá nhân.
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
