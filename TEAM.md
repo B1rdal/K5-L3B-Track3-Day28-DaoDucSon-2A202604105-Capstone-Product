@@ -6,7 +6,7 @@
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| B1rdal | Cần MSHV | P1–P5 | Hợp đồng, đo trọn chuỗi, quy lỗi, sửa sản phẩm, hồ sơ và demo |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
