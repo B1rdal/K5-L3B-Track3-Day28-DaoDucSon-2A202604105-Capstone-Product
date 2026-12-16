@@ -54,4 +54,4 @@ for case_id in ("C-006", "C-035"):
 
 ## Video dự phòng
 
-Bản ghi chạy hai ca có trong tệp `LogiX-SOLO-demo.mp4` đi kèm. Cần URL chia sẻ cho coach để hoàn tất bước kiểm tra nộp bài.
+[Bản ghi demo dự phòng trên Google Drive](https://drive.google.com/file/d/1iH5i3sH7cPgMSy3iol9MKE0l3UD2Kszd/view?usp=sharing) ghi lại hai ca C-006 và C-035.
